@@ -3,7 +3,9 @@ Using [command line editors](https://www.raspberrypi.org/documentation/linux/usa
 
 <code>
 VSCode
+
 ctrl-~ to open terminal
+
 ssh -R 52698:127.0.0.1:52698 user@domain
 </code>
 
