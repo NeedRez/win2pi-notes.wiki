@@ -8,7 +8,7 @@ On my systems, this is all I need to do:
 * <code>python -m pip install rmate</code>
 * <code>rmate filename</code>
 
-Establishing a [Putty](https://putty.org/) SSH connection is often the first step for developers running on Windows. It is also very useful to [use key pair allowing automatic log-in](https://www.howtoforge.com/ssh_key_based_logins_putty). Use a blank password for private key if you don't care about security or want to deal with Pageant. Editing the files could be done quickly with [Nano](https://www.nano-editor.org/) but also you might [install a remote editor server](https://github.com/sclukey/rmate-python) and [connect with SSH tunnel](https://acarril.github.io/posts/ssh-sripts-st3).
+Establishing a [Putty](https://putty.org/) SSH connection is often the first step for developers running on Windows. It is also very useful to [use key pair allowing automatic log-in](https://www.howtoforge.com/ssh_key_based_logins_putty). Use a blank password for private key if you don't care about security or want to deal with [Pageant](https://documentation.help/PuTTY/pageant-start.html). Editing the files could be done quickly with [Nano](https://www.nano-editor.org/) but also you might [install a remote editor server](https://github.com/sclukey/rmate-python) and [connect with SSH tunnel](https://acarril.github.io/posts/ssh-sripts-st3).
 
 # DNS debugging
 [Linux Force DHCP Client (dhclient) to Renew IP Address](https://www.cyberciti.biz/faq/howto-linux-renew-dhcp-client-ip-address/)
