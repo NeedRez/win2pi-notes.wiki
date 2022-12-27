@@ -2,7 +2,8 @@
 Using [command line editors](https://www.raspberrypi.org/documentation/linux/usage/text-editors.md) like [Nano](https://www.nano-editor.org/) to edit through [SSH](https://thepi.io/how-to-ssh-into-the-raspberry-pi/) is simple and quick to set up but perhaps you want a fancy editor like [Visual Studio Code](https://code.visualstudio.com/)? Firstly, there is a [simple step by step](https://www.hackster.io/Ladvien/editing-raspberry-pi-code-remotely-from-visual-studio-code-9d42e0) if you don't want to dig any deeper. If the link is broken or you want to learn more options (I recommend), read below.
 
 On my systems, this is all I need to do:
-* Run VSCode (_Remote VSCode_ extension already installed)
+* <code>sudo apt install pip</code> (python3-pip will be installed)
+* Run VSCode (_Remote VSCode_ extension already installed and enabled since I usually disable this)
 * <code>ctrl</code>~ to open terminal
 * <code>ssh -R 52698:127.0.0.1:52698 user@domain</code>
 * <code>python -m pip install rmate</code>
