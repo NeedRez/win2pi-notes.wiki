@@ -5,7 +5,7 @@ On my systems, this is all I need to do:
 * <code>sudo apt install pip</code> (python3-pip will be installed)
 * Run VSCode (_Remote VSCode_ extension already installed and enabled since I usually disable this)
 * <code>ctrl</code>~ to open terminal
-* <code>ssh -R 52698:127.0.0.1:52698 user@domain</code>
+* <code>ssh -R 52698:127.0.0.1:52698 user@domain</code> (PowerShell)
 * <code>python -m pip install rmate</code>
 * <code>rmate filename</code>
 
